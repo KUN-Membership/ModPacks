@@ -2,7 +2,7 @@
 	"$schema": "file:///E:/softdata/git/NumaPacks/schemas/ServerMetaSchema.schema.json",
 	"meta": {
 		"version": "1.0.0",
-		"name": "無限に続く世界 バックルーム(Minecraft 1.20.1)",
+		"name": "バックルーム鬼ごっこ(Minecraft 1.20.1)",
 		"description": "1.20.1",
 		"address": "",
 		"discord": {
