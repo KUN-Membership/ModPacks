@@ -1,0 +1,15 @@
+{
+  "id": "de.maxhenkel.voicechat:voicechat:1.20.1-2.6.27@jar",
+  "name": "Simple Voice Chat",
+  "type": "ForgeMod",
+  "artifact": {
+    "size": 4941878,
+    "MD5": "52d2ad80b626159fedad90be8325b0b8",
+    "url": "",
+    "license": "All Rights Reserved",
+    "manual": {
+      "url": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat/download/9350450",
+      "name": "voicechat-forge-1.20.1-2.6.27.jar"
+    }
+  }
+}

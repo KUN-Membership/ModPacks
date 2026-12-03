@@ -1,0 +1,15 @@
+{
+  "id": "draylar:identity2:2.2.4.3@jar",
+  "name": "Identity 2 (Morph)",
+  "type": "ForgeMod",
+  "artifact": {
+    "size": 852403,
+    "MD5": "6bee13265d7b1db356c0df53926ce8d3",
+    "url": "",
+    "license": "All Rights Reserved",
+    "manual": {
+      "url": "https://www.curseforge.com/minecraft/mc-mods/identity2/download/9387526",
+      "name": "1.20.1-identity2-forge-2.2.4.3.jar"
+    }
+  }
+}

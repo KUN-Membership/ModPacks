@@ -1,0 +1,15 @@
+{
+  "id": "gaboulibs:gaboulibs:1.9@jar",
+  "name": "Gabou's Libs",
+  "type": "ForgeMod",
+  "artifact": {
+    "size": 30217,
+    "MD5": "16dec835052f3a0c893ba50edf88dd7d",
+    "url": "",
+    "license": "All Rights Reserved",
+    "manual": {
+      "url": "https://www.curseforge.com/minecraft/mc-mods/gabous-libs/download/8774253",
+      "name": "gaboulibs-forge-1.9.jar"
+    }
+  }
+}

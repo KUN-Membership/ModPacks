@@ -1,0 +1,15 @@
+{
+  "id": "sa_core:sa_lib:1.0.1@jar",
+  "name": "Survivor's Arsenal: Lib",
+  "type": "ForgeMod",
+  "artifact": {
+    "size": 1703021,
+    "MD5": "bb73c7567c90919cdb111251020f2c41",
+    "url": "",
+    "license": "All Rights Reserved",
+    "manual": {
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sa-library/download/8766019",
+      "name": "sa_lib-forge-1.20.1-1.0.1.jar"
+    }
+  }
+}

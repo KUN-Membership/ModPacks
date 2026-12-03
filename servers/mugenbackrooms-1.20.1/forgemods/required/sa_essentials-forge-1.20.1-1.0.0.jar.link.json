@@ -1,0 +1,15 @@
+{
+  "id": "sa_combat:sa_essentials:1.0.0@jar",
+  "name": "Survivor's Arsenal: Essentials",
+  "type": "ForgeMod",
+  "artifact": {
+    "size": 5373290,
+    "MD5": "55469d3c4d8b7bdf1957dbe18c1fa15e",
+    "url": "",
+    "license": "All Rights Reserved",
+    "manual": {
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sa-essentials/download/8796645",
+      "name": "sa_essentials-forge-1.20.1-1.0.0.jar"
+    }
+  }
+}

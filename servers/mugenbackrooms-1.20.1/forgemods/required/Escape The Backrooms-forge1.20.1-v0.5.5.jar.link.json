@@ -1,0 +1,15 @@
+{
+  "id": "escape_the_backrooms:escape_the_backrooms:0.5.5@jar",
+  "name": "Escape The Backrooms (ETB)",
+  "type": "ForgeMod",
+  "artifact": {
+    "size": 9407424,
+    "MD5": "d98aff9d608c6510966f71aa6c4a0c8b",
+    "url": "",
+    "license": "All Rights Reserved",
+    "manual": {
+      "url": "https://www.curseforge.com/minecraft/mc-mods/escape-the-backrooms-etb/download/6329106",
+      "name": "Escape The Backrooms-forge1.20.1-v0.5.5.jar"
+    }
+  }
+}
