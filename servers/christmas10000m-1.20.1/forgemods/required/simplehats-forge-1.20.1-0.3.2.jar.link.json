@@ -1,0 +1,15 @@
+{
+  "id": "com.fonnymunkey:simplehats:1.20.1-0.3.2@jar",
+  "name": "Simple Hats",
+  "type": "ForgeMod",
+  "artifact": {
+    "size": 1413531,
+    "MD5": "5617686a811a3c1f6523166b7af7f0a8",
+    "url": "",
+    "license": "MIT (code) / All Rights Reserved (textures, models)",
+    "manual": {
+      "url": "https://modrinth.com/mod/simple-hats/version/1.20.1-0.3.2",
+      "name": "simplehats-forge-1.20.1-0.3.2.jar"
+    }
+  }
+}
