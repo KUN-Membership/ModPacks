@@ -1,0 +1,24 @@
+{
+	"$schema": "file:///E:/softdata/git/NumaPacks/schemas/ServerMetaSchema.schema.json",
+	"meta": {
+		"version": "1.0.0",
+		"name": "バニラ26.3(Minecraft 26.3)",
+		"description": "26.3",
+		"address": "",
+		"discord": {
+			"shortId": "Minecraft",
+			"largeImageText": "Minecraft",
+			"largeImageKey": "pack_numa"
+		},
+		"mainServer": false,
+		"autoconnect": false,
+		"javaOptions": {
+			"supported": "25.x",
+			"suggestedMajor": 25
+		}
+	},
+	"forge": {
+		"version": "66.1.13"
+	},
+	"untrackedFiles": []
+}

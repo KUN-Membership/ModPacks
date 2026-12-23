@@ -1,0 +1,16 @@
+{
+  "id": "de.maxhenkel.voicechat:voicechat:26.3-2.6.28@jar",
+  "name": "Simple Voice Chat",
+  "author": "Max Henkel",
+  "type": "ForgeMod",
+  "artifact": {
+    "size": 4932920,
+    "MD5": "514e73ac337223bee50ccf0e9dbcb2da",
+    "url": "",
+    "license": "All rights reserved",
+    "manual": {
+      "url": "https://modrinth.com/mod/simple-voice-chat/version/FvhMNVle",
+      "name": "voicechat-forge-2.6.28+26.3.jar"
+    }
+  }
+}
